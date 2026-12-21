@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d1c">
+  <title>Chicken Blaster — Space Defense</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Chicken Blaster home"><span class="brand-icon">🐔</span><span>CHICKEN<span class="accent"> BLASTER</span></span></a>
+      <div class="top-stats">
+        <span>BEST <b id="bestScore">0</b></span>
+        <span>LEVEL <b id="levelTop">1</b></span>
+        <button id="soundBtn" class="icon-btn" aria-label="Toggle sound">🔊</button>
+      </div>
+    </header>
+
+    <section id="homeScreen" class="screen home-screen">
+      <div class="hero">
+        <div class="eyebrow">🌌 GALACTIC POULTRY DEFENSE FORCE</div>
+        <h1>THE SKY IS<br><span>FULL OF CHICKENS!</span></h1>
+        <p>Defend the galaxy. Dodge the eggs. Become the ultimate Chicken Blaster.</p>
+        <div class="hero-actions">
+          <button id="playBtn" class="primary-btn">▶ PLAY NOW</button>
+          <button id="howBtn" class="secondary-btn">HOW TO PLAY</button>
+        </div>
+        <div class="feature-row"><span>🚀 5 PLANES</span><span>⚡ POWER-UPS</span><span>👾 BOSS WAVES</span></div>
+      </div>
+      <div class="preview-card">
+        <div class="planet planet-one"></div><div class="planet planet-two"></div>
+        <div class="preview-ship">🚀</div><div class="preview-chicken">🐔</div>
+        <div class="preview-chicken c2">🐤</div><div class="preview-chicken c3">🐓</div>
+        <div class="preview-caption">MISSION 01 <b>FEATHER FRENZY</b><small>Earth's orbit · Sector 7</small></div>
+      </div>
+      <section class="how-panel hidden" id="howPanel">
+        <h2>HOW TO PLAY</h2>
+        <p><b>Move:</b> Arrow keys / A-D / drag or touch the ship.</p>
+        <p><b>Fire:</b> Spacebar or hold the FIRE button.</p>
+        <p><b>Goal:</b> Blast the chickens, dodge falling eggs and collect power-ups.</p>
+        <button id="closeHow" class="secondary-btn">GOT IT</button>
+      </section>
+    </section>
+
+    <section id="gameScreen" class="screen game-screen hidden">
+      <div class="hud">
+        <div> SCORE <b id="score">0</b></div>
+        <div> ❤️ <b id="lives">3</b></div>
+        <div> WAVE <b id="wave">1</b></div>
+        <button id="pauseBtn" class="pause-btn">Ⅱ PAUSE</button>
+      </div>
+      <div class="game-wrap">
+        <canvas id="gameCanvas" aria-label="Chicken shooter game"></canvas>
+        <div id="overlay" class="game-overlay hidden">
+          <div class="overlay-card"><div class="overlay-emoji" id="overlayEmoji">⏸️</div><h2 id="overlayTitle">PAUSED</h2><p id="overlayText">Take a breather, pilot.</p>
+            <button id="resumeBtn" class="primary-btn">RESUME</button>
+            <button id="restartBtn" class="secondary-btn">RESTART</button>
+            <button id="homeBtn" class="text-btn">EXIT TO HOME</button>
+          </div>
+        </div>
+      </div>
+      <div class="mobile-controls">
+        <button id="leftBtn" class="control-btn">◀</button>
+        <button id="fireBtn" class="fire-btn">🔥 FIRE</button>
+        <button id="rightBtn" class="control-btn">▶</button>
+      </div>
+      <p class="game-tip">Move with ← → or A / D · Fire with SPACE · Collect ⭐ for rapid fire</p>
+    </section>
+
+    <footer>CHICKEN BLASTER <span>•</span> A tiny arcade adventure. Built for the web.</footer>
+  </main>
+  <script src="data.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
