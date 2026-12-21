@@ -1,0 +1,21 @@
+{
+  "game": {"title":"Chicken Blaster: Galactic Assault","maxLevel":200,"bossEvery":5,"startingLives":3,"startingBombs":2},
+  "ships": [
+    {"id":"rookie","name":"Starling","emoji":"🚀","price":0,"speed":5,"fireRate":330,"description":"Balanced starter craft."},
+    {"id":"comet","name":"Comet X","emoji":"🛸","price":120,"speed":6.2,"fireRate":290,"description":"Fast movement and quick turns."},
+    {"id":"phoenix","name":"Phoenix","emoji":"🔥","price":220,"speed":5.2,"fireRate":220,"description":"Rapid laser specialist."},
+    {"id":"guardian","name":"Guardian","emoji":"🛰️","price":300,"speed":4.6,"fireRate":340,"description":"Heavy hull and steady fire."},
+    {"id":"nebula","name":"Nebula V","emoji":"🌠","price":450,"speed":5.8,"fireRate":180,"description":"Elite experimental fighter."}
+  ],
+  "upgrades": [
+    {"id":"weapon","name":"Weapon power","description":"More damage and wider laser spread.","base":100,"max":5},
+    {"id":"hull","name":"Hull armor","description":"Adds one extra hull point per level.","base":90,"max":5},
+    {"id":"shield","name":"Shield capacity","description":"Extends shield duration.","base":110,"max":5}
+  ],
+  "enemies": [
+    {"emoji":"🐤","hp":1,"points":10,"speed":1.4},
+    {"emoji":"🐔","hp":2,"points":20,"speed":1.1},
+    {"emoji":"🐓","hp":3,"points":35,"speed":0.9},
+    {"emoji":"👾","hp":4,"points":50,"speed":1.0}
+  ]
+}
